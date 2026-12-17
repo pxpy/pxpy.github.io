@@ -4,7 +4,7 @@
     "display": "standalone",
     "background_color": "#fff",
     "start_url": "/",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "分享、学习、coding、新技能get√",
     "manifest_version": 2,
     "icons": [{
@@ -12,8 +12,20 @@
       "sizes": "52x52",
       "type": "image/png"
     },{
-       "src": "logo288.png",
-       "sizes": "288x288",
-       "type": "image/png"
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },{
+      "src": "logo288.png",
+      "sizes": "288x288",
+      "type": "image/png"
+    },{
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },{
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }]
   }
