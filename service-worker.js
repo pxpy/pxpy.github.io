@@ -26,8 +26,8 @@ self.addEventListener('message', (event) => {
  */
 self.__precacheManifest = [
   {
-    "url": "assets/js/app.85a722b4.js",
-    "revision": "11df37ceac2689c7deb6295c78aed622"
+    "url": "assets/js/app.beb3b3c7.js",
+    "revision": "578a1886cb9e2801d7e6f00007fd9dff"
   },
   {
     "url": "assets/css/0.styles.18ac1f54.css",
